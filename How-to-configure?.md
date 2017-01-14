@@ -25,7 +25,7 @@ The examples in the following fields suits for gmail configurations <br>
 **photos** - Directory path for saved images <br>
 ## Video
 **camera** - The chosen camera, the default is 0. if you have more then one camera installed in your system, enter 2/3 and so on<br>
-**fps** - The FPS for recording video
+**fps** - The FPS for recording video <br>
 **min_movement_object** - Set the min object size for movement detection. default is 2500. For smaller object detection, decrease it, and vice versa. <br>
 ## Notifications
 For now there are two services for push notifications: <br>
@@ -35,6 +35,5 @@ For now there are two services for push notifications: <br>
 **alarm** - Path for alarm sound (WAV file)
 ## Cloud
 To configure cloud service (Dropbox for now), go to Cloud tab in web UI, and follow the orders
-
 
 
