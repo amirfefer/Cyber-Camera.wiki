@@ -6,16 +6,17 @@ The configuration stores within `conf.ini`
 ### HTTPS connection
 You have to create self sign certificate for it, you can do this with openssl via linux terminal
 `$openssl req -x509 -newkey rsa:4096 -keyout key.pem -out cert.pem -days 365`<br>
+You can generate self sign cert via generators like [this](http://www.selfsignedcertificate.com/) (Not recommended). <br>
 **https** - yes/false - enable HTTPS connection <br>
 **certificate** Path for cert file, fill it only if you enabled HTTPS <br>
 **key** Path for private key file, fill it only if you enabled HTTPS <br>
 ## User
-HTTP basic auth require username and password, for example, username is Joe, and password is Doe
-therefore enter `Joe = Doe`
+HTTP basic auth require username and password. The password need to be hashed by SHA224 [generator](http://www.miniwebtool.com/sha224-hash-generator) for example, username is Joe, and password is Doe
+therefore enter `Joe = SSH224(Doe)`
 ## Mailer
 The examples in the following fields suits for gmail configuratins
 **to** - Email addresses for email notifications, separated by comma e.g joe@example.com,doe@example.com <br>
-**smtp** - SMTP server e.g smtp.googlemail.com <br>
+**smtp** - SMTP server e.g smtp.googlemail.com <b
 **port** - SMTP port e.g 465 <br> 
 **username** - Username for SMTP server <br>
 **password** - Password for SMTP server <br>
