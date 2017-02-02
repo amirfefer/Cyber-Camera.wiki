@@ -30,10 +30,10 @@ The examples in the following fields suits for gmail configurations <br>
 ## Notifications
 For now there are two services for push notifications: <br>
 **pushover** - Pushover is an app for android and ios. [Register](https://pushover.net/) and download the app. Fill here your user key. <br>
-**bxc** - boxcar is a service for push notification [Register](https://boxcar.io/) and download the app
+**bxc** - boxcar is a service for push notification [Register](https://boxcar.io/) and download the app, enter here your ID.
 ## Sound 
 **alarm** - Path for alarm sound (WAV file)
 ## Cloud
-To configure cloud service (Dropbox for now), go to Cloud tab in web UI, and follow the orders
+To configure cloud service (Dropbox for now), go to Cloud tab in web UI, and follow the instructions.
 
 
